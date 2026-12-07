@@ -1,0 +1,3247 @@
+{
+  "projects": [
+    {
+      "id": "proj-villa-meridian",
+      "updatedAt": "2026-12-06T21:37:17.556Z",
+      "current": {
+        "id": "proj-villa-meridian",
+        "name": "Villa Meridian — Two-Storey Sample",
+        "description": "Dimensionally consistent two-storey modern residence (10 m × 9 m footprint on 16 m × 20 m plot) with open living, kitchen/dining, two bathrooms, master bedroom, front balcony, staircase, and landscaped grounds.",
+        "version": 1,
+        "units": "m",
+        "updatedAt": "2026-12-06T21:37:17.556Z",
+        "plot": {
+          "width": 16,
+          "length": 20,
+          "orientationDeg": 0,
+          "groundElevation": 0,
+          "foundationHeight": 0.3
+        },
+        "spawnPoint": [
+          -0.6,
+          0,
+          7.2
+        ],
+        "spawnYaw": 0,
+        "floors": [
+          {
+            "id": "floor-ground",
+            "name": "Ground Floor",
+            "levelIndex": 0,
+            "elevation": 0.3,
+            "ceilingHeight": 3,
+            "slabThickness": 0.2,
+            "slabs": [
+              {
+                "id": "slab-ground-main",
+                "x": -5,
+                "z": -4.5,
+                "width": 10,
+                "depth": 9,
+                "material": "concrete-smooth"
+              }
+            ],
+            "cutouts": []
+          },
+          {
+            "id": "floor-first",
+            "name": "First Floor",
+            "levelIndex": 1,
+            "elevation": 3.5,
+            "ceilingHeight": 2.9,
+            "slabThickness": 0.2,
+            "slabs": [
+              {
+                "id": "slab-first-main",
+                "x": -5,
+                "z": -4.5,
+                "width": 10,
+                "depth": 9,
+                "material": "concrete-smooth"
+              },
+              {
+                "id": "slab-first-balcony",
+                "x": -3.5,
+                "z": 4.5,
+                "width": 6.6,
+                "depth": 1.8,
+                "material": "tile-marble"
+              }
+            ],
+            "cutouts": [
+              {
+                "id": "cutout-stairwell",
+                "x": 3.35,
+                "z": -0.9,
+                "width": 1.54,
+                "depth": 4.45
+              }
+            ]
+          }
+        ],
+        "rooms": [
+          {
+            "id": "room-living",
+            "name": "Living Room",
+            "floorId": "floor-ground",
+            "category": "living",
+            "bounds": {
+              "x": -5,
+              "z": -0.5,
+              "width": 5.6,
+              "depth": 5
+            },
+            "floorMaterial": "wood-oak",
+            "lightOn": true,
+            "lightIntensity": 1.2
+          },
+          {
+            "id": "room-kitchen",
+            "name": "Kitchen & Dining",
+            "floorId": "floor-ground",
+            "category": "kitchen",
+            "bounds": {
+              "x": -5,
+              "z": -4.5,
+              "width": 5.6,
+              "depth": 4
+            },
+            "floorMaterial": "tile-marble",
+            "lightOn": true,
+            "lightIntensity": 1.25
+          },
+          {
+            "id": "room-bath-ground",
+            "name": "Ground Bathroom",
+            "floorId": "floor-ground",
+            "category": "bathroom",
+            "bounds": {
+              "x": 0.6,
+              "z": -4.5,
+              "width": 4.4,
+              "depth": 3.3
+            },
+            "floorMaterial": "tile-ceramic",
+            "lightOn": true,
+            "lightIntensity": 1
+          },
+          {
+            "id": "room-stair-hall",
+            "name": "Staircase Hall",
+            "floorId": "floor-ground",
+            "category": "hallway",
+            "bounds": {
+              "x": 0.6,
+              "z": -1.2,
+              "width": 4.4,
+              "depth": 5.7
+            },
+            "floorMaterial": "tile-marble",
+            "lightOn": true,
+            "lightIntensity": 1.1
+          },
+          {
+            "id": "room-bedroom-master",
+            "name": "Master Bedroom",
+            "floorId": "floor-first",
+            "category": "bedroom",
+            "bounds": {
+              "x": -5,
+              "z": -0.5,
+              "width": 5.6,
+              "depth": 5
+            },
+            "floorMaterial": "wood-oak",
+            "lightOn": true,
+            "lightIntensity": 1.1
+          },
+          {
+            "id": "room-bath-upper",
+            "name": "Upper Bathroom",
+            "floorId": "floor-first",
+            "category": "bathroom",
+            "bounds": {
+              "x": -5,
+              "z": -4.5,
+              "width": 5.6,
+              "depth": 4
+            },
+            "floorMaterial": "tile-ceramic",
+            "lightOn": true,
+            "lightIntensity": 1
+          },
+          {
+            "id": "room-upper-landing",
+            "name": "Upper Landing",
+            "floorId": "floor-first",
+            "category": "hallway",
+            "bounds": {
+              "x": 0.6,
+              "z": -4.5,
+              "width": 4.4,
+              "depth": 9
+            },
+            "floorMaterial": "wood-oak",
+            "lightOn": true,
+            "lightIntensity": 1.05
+          },
+          {
+            "id": "room-balcony",
+            "name": "Front Balcony",
+            "floorId": "floor-first",
+            "category": "balcony",
+            "bounds": {
+              "x": -3.5,
+              "z": 4.5,
+              "width": 6.6,
+              "depth": 1.8
+            },
+            "floorMaterial": "tile-marble",
+            "lightOn": false,
+            "lightIntensity": 0.6
+          }
+        ],
+        "walls": [
+          {
+            "id": "wall-g-south",
+            "name": "Ground South Facade",
+            "floorId": "floor-ground",
+            "start": [
+              -5,
+              4.5
+            ],
+            "end": [
+              5,
+              4.5
+            ],
+            "thickness": 0.22,
+            "height": 3,
+            "isExterior": true,
+            "material": "stucco-warm"
+          },
+          {
+            "id": "wall-g-north",
+            "name": "Ground North Rear",
+            "floorId": "floor-ground",
+            "start": [
+              -5,
+              -4.5
+            ],
+            "end": [
+              5,
+              -4.5
+            ],
+            "thickness": 0.22,
+            "height": 3,
+            "isExterior": true,
+            "material": "stucco-warm"
+          },
+          {
+            "id": "wall-g-west",
+            "name": "Ground West Wall",
+            "floorId": "floor-ground",
+            "start": [
+              -5,
+              -4.5
+            ],
+            "end": [
+              -5,
+              4.5
+            ],
+            "thickness": 0.22,
+            "height": 3,
+            "isExterior": true,
+            "material": "stucco-warm"
+          },
+          {
+            "id": "wall-g-east",
+            "name": "Ground East Wall",
+            "floorId": "floor-ground",
+            "start": [
+              5,
+              -4.5
+            ],
+            "end": [
+              5,
+              4.5
+            ],
+            "thickness": 0.22,
+            "height": 3,
+            "isExterior": true,
+            "material": "stucco-warm"
+          },
+          {
+            "id": "wall-g-living-kitchen",
+            "name": "Living / Kitchen Partition",
+            "floorId": "floor-ground",
+            "start": [
+              -5,
+              -0.5
+            ],
+            "end": [
+              0.6,
+              -0.5
+            ],
+            "thickness": 0.14,
+            "height": 3,
+            "isExterior": false,
+            "material": "plaster-cream"
+          },
+          {
+            "id": "wall-g-center-spine",
+            "name": "Ground Spine Partition",
+            "floorId": "floor-ground",
+            "start": [
+              0.6,
+              -4.5
+            ],
+            "end": [
+              0.6,
+              4.5
+            ],
+            "thickness": 0.14,
+            "height": 3,
+            "isExterior": false,
+            "material": "plaster-cream"
+          },
+          {
+            "id": "wall-g-bath-south",
+            "name": "Ground Bathroom Wall",
+            "floorId": "floor-ground",
+            "start": [
+              0.6,
+              -1.2
+            ],
+            "end": [
+              5,
+              -1.2
+            ],
+            "thickness": 0.14,
+            "height": 3,
+            "isExterior": false,
+            "material": "plaster-sage"
+          },
+          {
+            "id": "wall-f-south",
+            "name": "First Floor South Facade",
+            "floorId": "floor-first",
+            "start": [
+              -5,
+              4.5
+            ],
+            "end": [
+              5,
+              4.5
+            ],
+            "thickness": 0.22,
+            "height": 2.9,
+            "isExterior": true,
+            "material": "stucco-warm"
+          },
+          {
+            "id": "wall-f-north",
+            "name": "First Floor North Rear",
+            "floorId": "floor-first",
+            "start": [
+              -5,
+              -4.5
+            ],
+            "end": [
+              5,
+              -4.5
+            ],
+            "thickness": 0.22,
+            "height": 2.9,
+            "isExterior": true,
+            "material": "stucco-warm"
+          },
+          {
+            "id": "wall-f-west",
+            "name": "First Floor West Wall",
+            "floorId": "floor-first",
+            "start": [
+              -5,
+              -4.5
+            ],
+            "end": [
+              -5,
+              4.5
+            ],
+            "thickness": 0.22,
+            "height": 2.9,
+            "isExterior": true,
+            "material": "stucco-warm"
+          },
+          {
+            "id": "wall-f-east",
+            "name": "First Floor East Wall",
+            "floorId": "floor-first",
+            "start": [
+              5,
+              -4.5
+            ],
+            "end": [
+              5,
+              4.5
+            ],
+            "thickness": 0.22,
+            "height": 2.9,
+            "isExterior": true,
+            "material": "stucco-warm"
+          },
+          {
+            "id": "wall-f-center-spine",
+            "name": "First Floor Spine Partition",
+            "floorId": "floor-first",
+            "start": [
+              0.6,
+              -4.5
+            ],
+            "end": [
+              0.6,
+              4.5
+            ],
+            "thickness": 0.14,
+            "height": 2.9,
+            "isExterior": false,
+            "material": "plaster-cream"
+          },
+          {
+            "id": "wall-f-bed-bath",
+            "name": "Bedroom / Upper Bath Wall",
+            "floorId": "floor-first",
+            "start": [
+              -5,
+              -0.5
+            ],
+            "end": [
+              0.6,
+              -0.5
+            ],
+            "thickness": 0.14,
+            "height": 2.9,
+            "isExterior": false,
+            "material": "plaster-cream"
+          },
+          {
+            "id": "wall-balcony-south",
+            "name": "Balcony South Railing",
+            "floorId": "floor-first",
+            "start": [
+              -3.5,
+              6.24
+            ],
+            "end": [
+              3.1,
+              6.24
+            ],
+            "thickness": 0.12,
+            "height": 1.05,
+            "isExterior": true,
+            "material": "metal-brass"
+          },
+          {
+            "id": "wall-balcony-west",
+            "name": "Balcony West Railing",
+            "floorId": "floor-first",
+            "start": [
+              -3.44,
+              4.5
+            ],
+            "end": [
+              -3.44,
+              6.24
+            ],
+            "thickness": 0.12,
+            "height": 1.05,
+            "isExterior": true,
+            "material": "stucco-slate"
+          },
+          {
+            "id": "wall-balcony-east",
+            "name": "Balcony East Railing",
+            "floorId": "floor-first",
+            "start": [
+              3.04,
+              4.5
+            ],
+            "end": [
+              3.04,
+              6.24
+            ],
+            "thickness": 0.12,
+            "height": 1.05,
+            "isExterior": true,
+            "material": "stucco-slate"
+          },
+          {
+            "id": "wall-stairwell-guard-w",
+            "name": "Stairwell West Guardrail",
+            "floorId": "floor-first",
+            "start": [
+              3.35,
+              -0.9
+            ],
+            "end": [
+              3.35,
+              3.55
+            ],
+            "thickness": 0.1,
+            "height": 1,
+            "isExterior": false,
+            "material": "metal-charcoal"
+          },
+          {
+            "id": "wall-stairwell-guard-s",
+            "name": "Stairwell South Guardrail",
+            "floorId": "floor-first",
+            "start": [
+              3.35,
+              3.55
+            ],
+            "end": [
+              4.89,
+              3.55
+            ],
+            "thickness": 0.1,
+            "height": 1,
+            "isExterior": false,
+            "material": "metal-charcoal"
+          }
+        ],
+        "openings": [
+          {
+            "id": "open-front-door",
+            "name": "Main Entrance Door",
+            "wallId": "wall-g-south",
+            "kind": "door",
+            "offset": 4.4,
+            "width": 1.15,
+            "height": 2.25,
+            "sillHeight": 0,
+            "isOpen": true,
+            "openAngleDeg": 85,
+            "hingeSide": "left",
+            "frameMaterial": "wood-walnut",
+            "leafMaterial": "wood-walnut"
+          },
+          {
+            "id": "open-living-front-win",
+            "name": "Living Room Picture Window",
+            "wallId": "wall-g-south",
+            "kind": "window",
+            "offset": 2.1,
+            "width": 2.2,
+            "height": 1.65,
+            "sillHeight": 0.65,
+            "isOpen": false
+          },
+          {
+            "id": "open-stair-front-win",
+            "name": "Foyer South Window",
+            "wallId": "wall-g-south",
+            "kind": "window",
+            "offset": 7.4,
+            "width": 1.5,
+            "height": 1.5,
+            "sillHeight": 0.8,
+            "isOpen": false
+          },
+          {
+            "id": "open-living-west-win",
+            "name": "Living West Window",
+            "wallId": "wall-g-west",
+            "kind": "window",
+            "offset": 6.5,
+            "width": 1.8,
+            "height": 1.55,
+            "sillHeight": 0.7,
+            "isOpen": false
+          },
+          {
+            "id": "open-kitchen-west-win",
+            "name": "Kitchen West Window",
+            "wallId": "wall-g-west",
+            "kind": "window",
+            "offset": 2,
+            "width": 1.5,
+            "height": 1.2,
+            "sillHeight": 1.05,
+            "isOpen": false
+          },
+          {
+            "id": "open-rear-patio-door",
+            "name": "Rear Garden Door",
+            "wallId": "wall-g-north",
+            "kind": "door",
+            "offset": 3.6,
+            "width": 1.35,
+            "height": 2.15,
+            "sillHeight": 0,
+            "isOpen": true,
+            "openAngleDeg": 85,
+            "hingeSide": "right"
+          },
+          {
+            "id": "open-kitchen-north-win",
+            "name": "Kitchen North Window",
+            "wallId": "wall-g-north",
+            "kind": "window",
+            "offset": 1.4,
+            "width": 1.6,
+            "height": 1.15,
+            "sillHeight": 1.05,
+            "isOpen": false
+          },
+          {
+            "id": "open-bath-g-win",
+            "name": "Ground Bath Window",
+            "wallId": "wall-g-east",
+            "kind": "window",
+            "offset": 1.7,
+            "width": 1,
+            "height": 0.85,
+            "sillHeight": 1.35,
+            "isOpen": false
+          },
+          {
+            "id": "open-living-kitchen-arch",
+            "name": "Living–Kitchen Archway",
+            "wallId": "wall-g-living-kitchen",
+            "kind": "archway",
+            "offset": 3.4,
+            "width": 2.3,
+            "height": 2.55,
+            "sillHeight": 0,
+            "isOpen": true
+          },
+          {
+            "id": "open-living-hall-arch",
+            "name": "Living–Hallway Archway",
+            "wallId": "wall-g-center-spine",
+            "kind": "archway",
+            "offset": 6.2,
+            "width": 2.1,
+            "height": 2.55,
+            "sillHeight": 0,
+            "isOpen": true
+          },
+          {
+            "id": "open-bath-g-door",
+            "name": "Ground Bathroom Door",
+            "wallId": "wall-g-bath-south",
+            "kind": "door",
+            "offset": 1.1,
+            "width": 0.9,
+            "height": 2.1,
+            "sillHeight": 0,
+            "isOpen": true,
+            "openAngleDeg": 86,
+            "hingeSide": "left"
+          },
+          {
+            "id": "open-bed-door",
+            "name": "Master Bedroom Door",
+            "wallId": "wall-f-center-spine",
+            "kind": "door",
+            "offset": 6.3,
+            "width": 0.95,
+            "height": 2.1,
+            "sillHeight": 0,
+            "isOpen": true,
+            "openAngleDeg": 86,
+            "hingeSide": "left"
+          },
+          {
+            "id": "open-bath-upper-door",
+            "name": "Upper Bathroom Door",
+            "wallId": "wall-f-center-spine",
+            "kind": "door",
+            "offset": 2,
+            "width": 0.9,
+            "height": 2.1,
+            "sillHeight": 0,
+            "isOpen": true,
+            "openAngleDeg": 86,
+            "hingeSide": "right"
+          },
+          {
+            "id": "open-balcony-bed-door",
+            "name": "Master Balcony Door",
+            "wallId": "wall-f-south",
+            "kind": "door",
+            "offset": 2.9,
+            "width": 1.45,
+            "height": 2.2,
+            "sillHeight": 0,
+            "isOpen": true,
+            "openAngleDeg": 85,
+            "hingeSide": "left"
+          },
+          {
+            "id": "open-balcony-hall-door",
+            "name": "Landing Balcony Door",
+            "wallId": "wall-f-south",
+            "kind": "door",
+            "offset": 6.9,
+            "width": 1.25,
+            "height": 2.2,
+            "sillHeight": 0,
+            "isOpen": true,
+            "openAngleDeg": 85,
+            "hingeSide": "right"
+          },
+          {
+            "id": "open-bed-west-win",
+            "name": "Bedroom West Window",
+            "wallId": "wall-f-west",
+            "kind": "window",
+            "offset": 6.5,
+            "width": 1.8,
+            "height": 1.45,
+            "sillHeight": 0.75,
+            "isOpen": false
+          },
+          {
+            "id": "open-bath-upper-win",
+            "name": "Upper Bath Window",
+            "wallId": "wall-f-north",
+            "kind": "window",
+            "offset": 2.5,
+            "width": 1.3,
+            "height": 0.95,
+            "sillHeight": 1.3,
+            "isOpen": false
+          },
+          {
+            "id": "open-stair-north-win",
+            "name": "Stair Landing North Window",
+            "wallId": "wall-f-north",
+            "kind": "window",
+            "offset": 7.4,
+            "width": 1.6,
+            "height": 1.65,
+            "sillHeight": 0.65,
+            "isOpen": false
+          }
+        ],
+        "stairs": [
+          {
+            "id": "stair-main",
+            "name": "Main Oak Staircase",
+            "fromFloorId": "floor-ground",
+            "toFloorId": "floor-first",
+            "start": [
+              4.12,
+              3.4
+            ],
+            "direction": [
+              0,
+              -1
+            ],
+            "width": 1.26,
+            "totalRise": 3.2,
+            "totalRun": 4.16,
+            "stepCount": 16,
+            "hasHandrails": true,
+            "treadMaterial": "wood-oak",
+            "stringerMaterial": "metal-charcoal"
+          }
+        ],
+        "furniture": [
+          {
+            "id": "furn-living-rug",
+            "name": "Living Area Rug",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "kind": "rug",
+            "position": [
+              -2.7,
+              0.015,
+              2
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              3.2,
+              0.02,
+              2.4
+            ],
+            "primaryMaterial": "fabric-linen",
+            "collidable": false
+          },
+          {
+            "id": "furn-living-sofa",
+            "name": "L-Line Lounge Sofa",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "kind": "sofa",
+            "position": [
+              -3.95,
+              0,
+              2
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              2.4,
+              0.82,
+              0.92
+            ],
+            "primaryMaterial": "fabric-charcoal",
+            "secondaryMaterial": "wood-walnut",
+            "collidable": true
+          },
+          {
+            "id": "furn-living-coffee-table",
+            "name": "Walnut Coffee Table",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "kind": "coffee-table",
+            "position": [
+              -2.65,
+              0,
+              2
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.15,
+              0.42,
+              0.65
+            ],
+            "primaryMaterial": "wood-walnut",
+            "secondaryMaterial": "metal-charcoal",
+            "collidable": true
+          },
+          {
+            "id": "furn-living-tv-console",
+            "name": "Media Console & TV",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "kind": "tv-console",
+            "position": [
+              -3.85,
+              0,
+              -0.16
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.65,
+              1.35,
+              0.42
+            ],
+            "primaryMaterial": "wood-walnut",
+            "secondaryMaterial": "metal-charcoal",
+            "collidable": true,
+            "interactive": true,
+            "isActive": true
+          },
+          {
+            "id": "furn-living-lamp",
+            "name": "Standing Floor Lamp",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "kind": "lamp",
+            "position": [
+              -4.4,
+              0,
+              0.3
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              0.42,
+              1.68,
+              0.42
+            ],
+            "primaryMaterial": "metal-brass",
+            "secondaryMaterial": "fabric-linen",
+            "collidable": true,
+            "interactive": true,
+            "isActive": true
+          },
+          {
+            "id": "furn-kitchen-counter",
+            "name": "Kitchen Base Counter",
+            "floorId": "floor-ground",
+            "roomId": "room-kitchen",
+            "kind": "kitchen-counter",
+            "position": [
+              -4.45,
+              0,
+              -2.85
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              2.5,
+              0.9,
+              0.68
+            ],
+            "primaryMaterial": "plaster-cream",
+            "secondaryMaterial": "tile-marble",
+            "collidable": true
+          },
+          {
+            "id": "furn-kitchen-fridge",
+            "name": "Built-In Refrigerator",
+            "floorId": "floor-ground",
+            "roomId": "room-kitchen",
+            "kind": "refrigerator",
+            "position": [
+              -4.45,
+              0,
+              -1.05
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              0.82,
+              2,
+              0.72
+            ],
+            "primaryMaterial": "metal-charcoal",
+            "collidable": true,
+            "interactive": true,
+            "isActive": true
+          },
+          {
+            "id": "furn-kitchen-island",
+            "name": "Kitchen Island",
+            "floorId": "floor-ground",
+            "roomId": "room-kitchen",
+            "kind": "kitchen-island",
+            "position": [
+              -2.75,
+              0,
+              -2.5
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              2.1,
+              0.92,
+              0.85
+            ],
+            "primaryMaterial": "wood-walnut",
+            "secondaryMaterial": "tile-marble",
+            "collidable": true
+          },
+          {
+            "id": "furn-dining-table",
+            "name": "Oak Dining Table",
+            "floorId": "floor-ground",
+            "roomId": "room-kitchen",
+            "kind": "dining-table",
+            "position": [
+              -0.75,
+              0,
+              -2.65
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.5,
+              0.76,
+              0.95
+            ],
+            "primaryMaterial": "wood-oak",
+            "secondaryMaterial": "metal-charcoal",
+            "collidable": true
+          },
+          {
+            "id": "furn-bath-g-vanity",
+            "name": "Powder Vanity & Mirror",
+            "floorId": "floor-ground",
+            "roomId": "room-bath-ground",
+            "kind": "vanity",
+            "position": [
+              2.8,
+              0,
+              -4.05
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.1,
+              1.85,
+              0.52
+            ],
+            "primaryMaterial": "wood-walnut",
+            "secondaryMaterial": "tile-marble",
+            "collidable": true
+          },
+          {
+            "id": "furn-bath-g-toilet",
+            "name": "WC Fixture",
+            "floorId": "floor-ground",
+            "roomId": "room-bath-ground",
+            "kind": "toilet",
+            "position": [
+              1.25,
+              0,
+              -3.95
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              0.46,
+              0.78,
+              0.68
+            ],
+            "primaryMaterial": "plaster-cream",
+            "collidable": true
+          },
+          {
+            "id": "furn-bath-g-shower",
+            "name": "Walk-In Shower",
+            "floorId": "floor-ground",
+            "roomId": "room-bath-ground",
+            "kind": "shower",
+            "position": [
+              4.25,
+              0,
+              -3.7
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.15,
+              2.2,
+              1.2
+            ],
+            "primaryMaterial": "glass-clear",
+            "secondaryMaterial": "metal-charcoal",
+            "collidable": true
+          },
+          {
+            "id": "furn-bed-master",
+            "name": "King Platform Bed",
+            "floorId": "floor-first",
+            "roomId": "room-bedroom-master",
+            "kind": "bed",
+            "position": [
+              -3.4,
+              0,
+              1.9
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              2,
+              0.95,
+              2.15
+            ],
+            "primaryMaterial": "fabric-linen",
+            "secondaryMaterial": "wood-walnut",
+            "collidable": true
+          },
+          {
+            "id": "furn-bed-nightstand-1",
+            "name": "Left Nightstand",
+            "floorId": "floor-first",
+            "roomId": "room-bedroom-master",
+            "kind": "nightstand",
+            "position": [
+              -4.45,
+              0,
+              0.55
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              0.55,
+              0.55,
+              0.45
+            ],
+            "primaryMaterial": "wood-walnut",
+            "collidable": true
+          },
+          {
+            "id": "furn-bed-wardrobe",
+            "name": "Oak Wardrobe",
+            "floorId": "floor-first",
+            "roomId": "room-bedroom-master",
+            "kind": "wardrobe",
+            "position": [
+              -1.45,
+              0,
+              0
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              2.2,
+              2.25,
+              0.62
+            ],
+            "primaryMaterial": "wood-oak",
+            "secondaryMaterial": "metal-brass",
+            "collidable": true
+          },
+          {
+            "id": "furn-bed-desk",
+            "name": "Study Desk & Chair",
+            "floorId": "floor-first",
+            "roomId": "room-bedroom-master",
+            "kind": "desk",
+            "position": [
+              -0.35,
+              0,
+              3.3
+            ],
+            "rotationY": -1.5707963267948966,
+            "dimensions": [
+              1.35,
+              0.76,
+              0.65
+            ],
+            "primaryMaterial": "wood-oak",
+            "secondaryMaterial": "metal-charcoal",
+            "collidable": true
+          },
+          {
+            "id": "furn-bath-u-vanity",
+            "name": "Double Vanity",
+            "floorId": "floor-first",
+            "roomId": "room-bath-upper",
+            "kind": "vanity",
+            "position": [
+              -2.4,
+              0,
+              -4.05
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.5,
+              1.85,
+              0.55
+            ],
+            "primaryMaterial": "wood-oak",
+            "secondaryMaterial": "tile-marble",
+            "collidable": true
+          },
+          {
+            "id": "furn-bath-u-toilet",
+            "name": "Upper WC",
+            "floorId": "floor-first",
+            "roomId": "room-bath-upper",
+            "kind": "toilet",
+            "position": [
+              -0.55,
+              0,
+              -3.95
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              0.46,
+              0.78,
+              0.68
+            ],
+            "primaryMaterial": "plaster-cream",
+            "collidable": true
+          },
+          {
+            "id": "furn-bath-u-shower",
+            "name": "Glass Rain Shower",
+            "floorId": "floor-first",
+            "roomId": "room-bath-upper",
+            "kind": "shower",
+            "position": [
+              -4.15,
+              0,
+              -3.7
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.25,
+              2.2,
+              1.3
+            ],
+            "primaryMaterial": "glass-clear",
+            "secondaryMaterial": "metal-charcoal",
+            "collidable": true
+          }
+        ],
+        "fixtures": [
+          {
+            "id": "fix-sw-living",
+            "name": "Living Room Light Switch",
+            "kind": "light-switch",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "position": [
+              0.16,
+              1.25,
+              4.37
+            ],
+            "rotationY": 3.141592653589793,
+            "dimensions": [
+              0.1,
+              0.14,
+              0.03
+            ],
+            "isOn": true,
+            "targetRoomId": "room-living"
+          },
+          {
+            "id": "fix-sw-kitchen",
+            "name": "Kitchen Light Switch",
+            "kind": "light-switch",
+            "floorId": "floor-ground",
+            "roomId": "room-kitchen",
+            "position": [
+              -0.25,
+              1.25,
+              -0.59
+            ],
+            "rotationY": 3.141592653589793,
+            "dimensions": [
+              0.1,
+              0.14,
+              0.03
+            ],
+            "isOn": true,
+            "targetRoomId": "room-kitchen"
+          },
+          {
+            "id": "fix-sw-hall",
+            "name": "Staircase Hall Light Switch",
+            "kind": "light-switch",
+            "floorId": "floor-ground",
+            "roomId": "room-stair-hall",
+            "position": [
+              0.69,
+              1.25,
+              3
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              0.1,
+              0.14,
+              0.03
+            ],
+            "isOn": true,
+            "targetRoomId": "room-stair-hall"
+          },
+          {
+            "id": "fix-sw-bath-g",
+            "name": "Ground Bath Light Switch",
+            "kind": "light-switch",
+            "floorId": "floor-ground",
+            "roomId": "room-bath-ground",
+            "position": [
+              2.35,
+              1.25,
+              -1.11
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              0.1,
+              0.14,
+              0.03
+            ],
+            "isOn": true,
+            "targetRoomId": "room-bath-ground"
+          },
+          {
+            "id": "fix-sw-bedroom",
+            "name": "Master Bedroom Light Switch",
+            "kind": "light-switch",
+            "floorId": "floor-first",
+            "roomId": "room-bedroom-master",
+            "position": [
+              0.51,
+              1.25,
+              2.5
+            ],
+            "rotationY": -1.5707963267948966,
+            "dimensions": [
+              0.1,
+              0.14,
+              0.03
+            ],
+            "isOn": true,
+            "targetRoomId": "room-bedroom-master"
+          },
+          {
+            "id": "fix-sw-bath-u",
+            "name": "Upper Bath Light Switch",
+            "kind": "light-switch",
+            "floorId": "floor-first",
+            "roomId": "room-bath-upper",
+            "position": [
+              0.69,
+              1.25,
+              -1.85
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              0.1,
+              0.14,
+              0.03
+            ],
+            "isOn": true,
+            "targetRoomId": "room-bath-upper"
+          },
+          {
+            "id": "fix-sw-landing",
+            "name": "Upper Landing Light Switch",
+            "kind": "light-switch",
+            "floorId": "floor-first",
+            "roomId": "room-upper-landing",
+            "position": [
+              0.69,
+              1.25,
+              0.4
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              0.1,
+              0.14,
+              0.03
+            ],
+            "isOn": true,
+            "targetRoomId": "room-upper-landing"
+          },
+          {
+            "id": "fix-fan-living",
+            "name": "Living Room Ceiling Fan",
+            "kind": "ceiling-fan",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "position": [
+              -2.2,
+              2.7199999999999998,
+              2
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.32,
+              0.28,
+              1.32
+            ],
+            "isOn": true,
+            "material": "wood-walnut"
+          },
+          {
+            "id": "fix-fan-bedroom",
+            "name": "Bedroom Ceiling Fan",
+            "kind": "ceiling-fan",
+            "floorId": "floor-first",
+            "roomId": "room-bedroom-master",
+            "position": [
+              -2.2,
+              2.62,
+              2.1
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              1.28,
+              0.28,
+              1.28
+            ],
+            "isOn": false,
+            "material": "wood-oak"
+          },
+          {
+            "id": "fix-curtain-living-front",
+            "name": "Living Front Curtains",
+            "kind": "curtain",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "position": [
+              -2.9,
+              1.52,
+              4.32
+            ],
+            "rotationY": 0,
+            "dimensions": [
+              2.45,
+              2.1,
+              0.08
+            ],
+            "isOn": true,
+            "openingId": "open-living-front-win",
+            "material": "fabric-linen"
+          },
+          {
+            "id": "fix-curtain-living-west",
+            "name": "Living West Curtains",
+            "kind": "curtain",
+            "floorId": "floor-ground",
+            "roomId": "room-living",
+            "position": [
+              -4.82,
+              1.52,
+              2
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              2.05,
+              2.05,
+              0.08
+            ],
+            "isOn": false,
+            "openingId": "open-living-west-win",
+            "material": "fabric-linen"
+          },
+          {
+            "id": "fix-curtain-bed-west",
+            "name": "Bedroom West Curtains",
+            "kind": "curtain",
+            "floorId": "floor-first",
+            "roomId": "room-bedroom-master",
+            "position": [
+              -4.82,
+              1.5,
+              2
+            ],
+            "rotationY": 1.5707963267948966,
+            "dimensions": [
+              2.05,
+              2,
+              0.08
+            ],
+            "isOn": true,
+            "openingId": "open-bed-west-win",
+            "material": "fabric-linen"
+          }
+        ],
+        "exterior": [
+          {
+            "id": "ext-step-1",
+            "name": "Porch Step 1",
+            "kind": "step",
+            "position": [
+              -0.6,
+              0.05,
+              5.15
+            ],
+            "dimensions": [
+              2.2,
+              0.1,
+              0.45
+            ],
+            "material": "concrete-paver",
+            "collidable": true
+          },
+          {
+            "id": "ext-step-2",
+            "name": "Porch Step 2",
+            "kind": "step",
+            "position": [
+              -0.6,
+              0.1,
+              4.72
+            ],
+            "dimensions": [
+              2.2,
+              0.2,
+              0.45
+            ],
+            "material": "concrete-paver",
+            "collidable": true
+          },
+          {
+            "id": "ext-walkway",
+            "name": "Entry Walkway",
+            "kind": "walkway",
+            "position": [
+              -0.6,
+              0.01,
+              7.6
+            ],
+            "dimensions": [
+              2,
+              0.02,
+              4.8
+            ],
+            "material": "concrete-paver",
+            "collidable": false
+          },
+          {
+            "id": "ext-driveway",
+            "name": "Side Driveway",
+            "kind": "driveway",
+            "position": [
+              6.4,
+              0.01,
+              4.2
+            ],
+            "dimensions": [
+              2.8,
+              0.02,
+              11.4
+            ],
+            "material": "concrete-smooth",
+            "collidable": false
+          },
+          {
+            "id": "ext-rear-patio",
+            "name": "Garden Patio",
+            "kind": "patio",
+            "position": [
+              -1.4,
+              0.08,
+              -6.1
+            ],
+            "dimensions": [
+              5.2,
+              0.16,
+              3
+            ],
+            "material": "tile-marble",
+            "collidable": true
+          },
+          {
+            "id": "ext-bound-north",
+            "name": "North Boundary Wall",
+            "kind": "boundary-wall",
+            "position": [
+              0,
+              0.9,
+              -9.9
+            ],
+            "dimensions": [
+              16,
+              1.8,
+              0.2
+            ],
+            "material": "stucco-warm",
+            "collidable": true
+          },
+          {
+            "id": "ext-bound-west",
+            "name": "West Boundary Wall",
+            "kind": "boundary-wall",
+            "position": [
+              -7.9,
+              0.9,
+              0
+            ],
+            "dimensions": [
+              0.2,
+              1.8,
+              20
+            ],
+            "material": "stucco-warm",
+            "collidable": true
+          },
+          {
+            "id": "ext-bound-east",
+            "name": "East Boundary Wall",
+            "kind": "boundary-wall",
+            "position": [
+              7.9,
+              0.9,
+              0
+            ],
+            "dimensions": [
+              0.2,
+              1.8,
+              20
+            ],
+            "material": "stucco-warm",
+            "collidable": true
+          },
+          {
+            "id": "ext-bound-south-w",
+            "name": "South Boundary Wall West",
+            "kind": "boundary-wall",
+            "position": [
+              -4.9,
+              0.9,
+              9.9
+            ],
+            "dimensions": [
+              6.2,
+              1.8,
+              0.2
+            ],
+            "material": "stucco-warm",
+            "collidable": true
+          },
+          {
+            "id": "ext-bound-south-mid",
+            "name": "South Boundary Wall Mid",
+            "kind": "boundary-wall",
+            "position": [
+              2.7,
+              0.9,
+              9.9
+            ],
+            "dimensions": [
+              4.2,
+              1.8,
+              0.2
+            ],
+            "material": "stucco-warm",
+            "collidable": true
+          },
+          {
+            "id": "ext-tree-fl",
+            "name": "Front Oak Tree",
+            "kind": "tree",
+            "position": [
+              -5.8,
+              0,
+              7.2
+            ],
+            "dimensions": [
+              1.6,
+              4.2,
+              1.6
+            ],
+            "material": "grass-lawn",
+            "collidable": true
+          },
+          {
+            "id": "ext-tree-bl",
+            "name": "Back Garden Tree",
+            "kind": "tree",
+            "position": [
+              -6,
+              0,
+              -7.8
+            ],
+            "dimensions": [
+              1.8,
+              4.6,
+              1.8
+            ],
+            "material": "grass-lawn",
+            "collidable": true
+          },
+          {
+            "id": "ext-tree-br",
+            "name": "Corner Cypress",
+            "kind": "tree",
+            "position": [
+              5.6,
+              0,
+              -7.6
+            ],
+            "dimensions": [
+              1.4,
+              4.4,
+              1.4
+            ],
+            "material": "grass-lawn",
+            "collidable": true
+          }
+        ]
+      },
+      "revisions": [
+        {
+          "revisionNumber": 1,
+          "savedAt": "2026-12-06T21:37:17.556Z",
+          "note": "Design checkpoint",
+          "snapshot": {
+            "id": "proj-villa-meridian",
+            "name": "Villa Meridian — Two-Storey Sample",
+            "description": "Dimensionally consistent two-storey modern residence (10 m × 9 m footprint on 16 m × 20 m plot) with open living, kitchen/dining, two bathrooms, master bedroom, front balcony, staircase, and landscaped grounds.",
+            "version": 1,
+            "units": "m",
+            "updatedAt": "2026-12-06T21:37:17.556Z",
+            "plot": {
+              "width": 16,
+              "length": 20,
+              "orientationDeg": 0,
+              "groundElevation": 0,
+              "foundationHeight": 0.3
+            },
+            "spawnPoint": [
+              -0.6,
+              0,
+              7.2
+            ],
+            "spawnYaw": 0,
+            "floors": [
+              {
+                "id": "floor-ground",
+                "name": "Ground Floor",
+                "levelIndex": 0,
+                "elevation": 0.3,
+                "ceilingHeight": 3,
+                "slabThickness": 0.2,
+                "slabs": [
+                  {
+                    "id": "slab-ground-main",
+                    "x": -5,
+                    "z": -4.5,
+                    "width": 10,
+                    "depth": 9,
+                    "material": "concrete-smooth"
+                  }
+                ],
+                "cutouts": []
+              },
+              {
+                "id": "floor-first",
+                "name": "First Floor",
+                "levelIndex": 1,
+                "elevation": 3.5,
+                "ceilingHeight": 2.9,
+                "slabThickness": 0.2,
+                "slabs": [
+                  {
+                    "id": "slab-first-main",
+                    "x": -5,
+                    "z": -4.5,
+                    "width": 10,
+                    "depth": 9,
+                    "material": "concrete-smooth"
+                  },
+                  {
+                    "id": "slab-first-balcony",
+                    "x": -3.5,
+                    "z": 4.5,
+                    "width": 6.6,
+                    "depth": 1.8,
+                    "material": "tile-marble"
+                  }
+                ],
+                "cutouts": [
+                  {
+                    "id": "cutout-stairwell",
+                    "x": 3.35,
+                    "z": -0.9,
+                    "width": 1.54,
+                    "depth": 4.45
+                  }
+                ]
+              }
+            ],
+            "rooms": [
+              {
+                "id": "room-living",
+                "name": "Living Room",
+                "floorId": "floor-ground",
+                "category": "living",
+                "bounds": {
+                  "x": -5,
+                  "z": -0.5,
+                  "width": 5.6,
+                  "depth": 5
+                },
+                "floorMaterial": "wood-oak",
+                "lightOn": true,
+                "lightIntensity": 1.2
+              },
+              {
+                "id": "room-kitchen",
+                "name": "Kitchen & Dining",
+                "floorId": "floor-ground",
+                "category": "kitchen",
+                "bounds": {
+                  "x": -5,
+                  "z": -4.5,
+                  "width": 5.6,
+                  "depth": 4
+                },
+                "floorMaterial": "tile-marble",
+                "lightOn": true,
+                "lightIntensity": 1.25
+              },
+              {
+                "id": "room-bath-ground",
+                "name": "Ground Bathroom",
+                "floorId": "floor-ground",
+                "category": "bathroom",
+                "bounds": {
+                  "x": 0.6,
+                  "z": -4.5,
+                  "width": 4.4,
+                  "depth": 3.3
+                },
+                "floorMaterial": "tile-ceramic",
+                "lightOn": true,
+                "lightIntensity": 1
+              },
+              {
+                "id": "room-stair-hall",
+                "name": "Staircase Hall",
+                "floorId": "floor-ground",
+                "category": "hallway",
+                "bounds": {
+                  "x": 0.6,
+                  "z": -1.2,
+                  "width": 4.4,
+                  "depth": 5.7
+                },
+                "floorMaterial": "tile-marble",
+                "lightOn": true,
+                "lightIntensity": 1.1
+              },
+              {
+                "id": "room-bedroom-master",
+                "name": "Master Bedroom",
+                "floorId": "floor-first",
+                "category": "bedroom",
+                "bounds": {
+                  "x": -5,
+                  "z": -0.5,
+                  "width": 5.6,
+                  "depth": 5
+                },
+                "floorMaterial": "wood-oak",
+                "lightOn": true,
+                "lightIntensity": 1.1
+              },
+              {
+                "id": "room-bath-upper",
+                "name": "Upper Bathroom",
+                "floorId": "floor-first",
+                "category": "bathroom",
+                "bounds": {
+                  "x": -5,
+                  "z": -4.5,
+                  "width": 5.6,
+                  "depth": 4
+                },
+                "floorMaterial": "tile-ceramic",
+                "lightOn": true,
+                "lightIntensity": 1
+              },
+              {
+                "id": "room-upper-landing",
+                "name": "Upper Landing",
+                "floorId": "floor-first",
+                "category": "hallway",
+                "bounds": {
+                  "x": 0.6,
+                  "z": -4.5,
+                  "width": 4.4,
+                  "depth": 9
+                },
+                "floorMaterial": "wood-oak",
+                "lightOn": true,
+                "lightIntensity": 1.05
+              },
+              {
+                "id": "room-balcony",
+                "name": "Front Balcony",
+                "floorId": "floor-first",
+                "category": "balcony",
+                "bounds": {
+                  "x": -3.5,
+                  "z": 4.5,
+                  "width": 6.6,
+                  "depth": 1.8
+                },
+                "floorMaterial": "tile-marble",
+                "lightOn": false,
+                "lightIntensity": 0.6
+              }
+            ],
+            "walls": [
+              {
+                "id": "wall-g-south",
+                "name": "Ground South Facade",
+                "floorId": "floor-ground",
+                "start": [
+                  -5,
+                  4.5
+                ],
+                "end": [
+                  5,
+                  4.5
+                ],
+                "thickness": 0.22,
+                "height": 3,
+                "isExterior": true,
+                "material": "stucco-warm"
+              },
+              {
+                "id": "wall-g-north",
+                "name": "Ground North Rear",
+                "floorId": "floor-ground",
+                "start": [
+                  -5,
+                  -4.5
+                ],
+                "end": [
+                  5,
+                  -4.5
+                ],
+                "thickness": 0.22,
+                "height": 3,
+                "isExterior": true,
+                "material": "stucco-warm"
+              },
+              {
+                "id": "wall-g-west",
+                "name": "Ground West Wall",
+                "floorId": "floor-ground",
+                "start": [
+                  -5,
+                  -4.5
+                ],
+                "end": [
+                  -5,
+                  4.5
+                ],
+                "thickness": 0.22,
+                "height": 3,
+                "isExterior": true,
+                "material": "stucco-warm"
+              },
+              {
+                "id": "wall-g-east",
+                "name": "Ground East Wall",
+                "floorId": "floor-ground",
+                "start": [
+                  5,
+                  -4.5
+                ],
+                "end": [
+                  5,
+                  4.5
+                ],
+                "thickness": 0.22,
+                "height": 3,
+                "isExterior": true,
+                "material": "stucco-warm"
+              },
+              {
+                "id": "wall-g-living-kitchen",
+                "name": "Living / Kitchen Partition",
+                "floorId": "floor-ground",
+                "start": [
+                  -5,
+                  -0.5
+                ],
+                "end": [
+                  0.6,
+                  -0.5
+                ],
+                "thickness": 0.14,
+                "height": 3,
+                "isExterior": false,
+                "material": "plaster-cream"
+              },
+              {
+                "id": "wall-g-center-spine",
+                "name": "Ground Spine Partition",
+                "floorId": "floor-ground",
+                "start": [
+                  0.6,
+                  -4.5
+                ],
+                "end": [
+                  0.6,
+                  4.5
+                ],
+                "thickness": 0.14,
+                "height": 3,
+                "isExterior": false,
+                "material": "plaster-cream"
+              },
+              {
+                "id": "wall-g-bath-south",
+                "name": "Ground Bathroom Wall",
+                "floorId": "floor-ground",
+                "start": [
+                  0.6,
+                  -1.2
+                ],
+                "end": [
+                  5,
+                  -1.2
+                ],
+                "thickness": 0.14,
+                "height": 3,
+                "isExterior": false,
+                "material": "plaster-sage"
+              },
+              {
+                "id": "wall-f-south",
+                "name": "First Floor South Facade",
+                "floorId": "floor-first",
+                "start": [
+                  -5,
+                  4.5
+                ],
+                "end": [
+                  5,
+                  4.5
+                ],
+                "thickness": 0.22,
+                "height": 2.9,
+                "isExterior": true,
+                "material": "stucco-warm"
+              },
+              {
+                "id": "wall-f-north",
+                "name": "First Floor North Rear",
+                "floorId": "floor-first",
+                "start": [
+                  -5,
+                  -4.5
+                ],
+                "end": [
+                  5,
+                  -4.5
+                ],
+                "thickness": 0.22,
+                "height": 2.9,
+                "isExterior": true,
+                "material": "stucco-warm"
+              },
+              {
+                "id": "wall-f-west",
+                "name": "First Floor West Wall",
+                "floorId": "floor-first",
+                "start": [
+                  -5,
+                  -4.5
+                ],
+                "end": [
+                  -5,
+                  4.5
+                ],
+                "thickness": 0.22,
+                "height": 2.9,
+                "isExterior": true,
+                "material": "stucco-warm"
+              },
+              {
+                "id": "wall-f-east",
+                "name": "First Floor East Wall",
+                "floorId": "floor-first",
+                "start": [
+                  5,
+                  -4.5
+                ],
+                "end": [
+                  5,
+                  4.5
+                ],
+                "thickness": 0.22,
+                "height": 2.9,
+                "isExterior": true,
+                "material": "stucco-warm"
+              },
+              {
+                "id": "wall-f-center-spine",
+                "name": "First Floor Spine Partition",
+                "floorId": "floor-first",
+                "start": [
+                  0.6,
+                  -4.5
+                ],
+                "end": [
+                  0.6,
+                  4.5
+                ],
+                "thickness": 0.14,
+                "height": 2.9,
+                "isExterior": false,
+                "material": "plaster-cream"
+              },
+              {
+                "id": "wall-f-bed-bath",
+                "name": "Bedroom / Upper Bath Wall",
+                "floorId": "floor-first",
+                "start": [
+                  -5,
+                  -0.5
+                ],
+                "end": [
+                  0.6,
+                  -0.5
+                ],
+                "thickness": 0.14,
+                "height": 2.9,
+                "isExterior": false,
+                "material": "plaster-cream"
+              },
+              {
+                "id": "wall-balcony-south",
+                "name": "Balcony South Railing",
+                "floorId": "floor-first",
+                "start": [
+                  -3.5,
+                  6.24
+                ],
+                "end": [
+                  3.1,
+                  6.24
+                ],
+                "thickness": 0.12,
+                "height": 1.05,
+                "isExterior": true,
+                "material": "metal-brass"
+              },
+              {
+                "id": "wall-balcony-west",
+                "name": "Balcony West Railing",
+                "floorId": "floor-first",
+                "start": [
+                  -3.44,
+                  4.5
+                ],
+                "end": [
+                  -3.44,
+                  6.24
+                ],
+                "thickness": 0.12,
+                "height": 1.05,
+                "isExterior": true,
+                "material": "stucco-slate"
+              },
+              {
+                "id": "wall-balcony-east",
+                "name": "Balcony East Railing",
+                "floorId": "floor-first",
+                "start": [
+                  3.04,
+                  4.5
+                ],
+                "end": [
+                  3.04,
+                  6.24
+                ],
+                "thickness": 0.12,
+                "height": 1.05,
+                "isExterior": true,
+                "material": "stucco-slate"
+              },
+              {
+                "id": "wall-stairwell-guard-w",
+                "name": "Stairwell West Guardrail",
+                "floorId": "floor-first",
+                "start": [
+                  3.35,
+                  -0.9
+                ],
+                "end": [
+                  3.35,
+                  3.55
+                ],
+                "thickness": 0.1,
+                "height": 1,
+                "isExterior": false,
+                "material": "metal-charcoal"
+              },
+              {
+                "id": "wall-stairwell-guard-s",
+                "name": "Stairwell South Guardrail",
+                "floorId": "floor-first",
+                "start": [
+                  3.35,
+                  3.55
+                ],
+                "end": [
+                  4.89,
+                  3.55
+                ],
+                "thickness": 0.1,
+                "height": 1,
+                "isExterior": false,
+                "material": "metal-charcoal"
+              }
+            ],
+            "openings": [
+              {
+                "id": "open-front-door",
+                "name": "Main Entrance Door",
+                "wallId": "wall-g-south",
+                "kind": "door",
+                "offset": 4.4,
+                "width": 1.15,
+                "height": 2.25,
+                "sillHeight": 0,
+                "isOpen": true,
+                "openAngleDeg": 85,
+                "hingeSide": "left",
+                "frameMaterial": "wood-walnut",
+                "leafMaterial": "wood-walnut"
+              },
+              {
+                "id": "open-living-front-win",
+                "name": "Living Room Picture Window",
+                "wallId": "wall-g-south",
+                "kind": "window",
+                "offset": 2.1,
+                "width": 2.2,
+                "height": 1.65,
+                "sillHeight": 0.65,
+                "isOpen": false
+              },
+              {
+                "id": "open-stair-front-win",
+                "name": "Foyer South Window",
+                "wallId": "wall-g-south",
+                "kind": "window",
+                "offset": 7.4,
+                "width": 1.5,
+                "height": 1.5,
+                "sillHeight": 0.8,
+                "isOpen": false
+              },
+              {
+                "id": "open-living-west-win",
+                "name": "Living West Window",
+                "wallId": "wall-g-west",
+                "kind": "window",
+                "offset": 6.5,
+                "width": 1.8,
+                "height": 1.55,
+                "sillHeight": 0.7,
+                "isOpen": false
+              },
+              {
+                "id": "open-kitchen-west-win",
+                "name": "Kitchen West Window",
+                "wallId": "wall-g-west",
+                "kind": "window",
+                "offset": 2,
+                "width": 1.5,
+                "height": 1.2,
+                "sillHeight": 1.05,
+                "isOpen": false
+              },
+              {
+                "id": "open-rear-patio-door",
+                "name": "Rear Garden Door",
+                "wallId": "wall-g-north",
+                "kind": "door",
+                "offset": 3.6,
+                "width": 1.35,
+                "height": 2.15,
+                "sillHeight": 0,
+                "isOpen": true,
+                "openAngleDeg": 85,
+                "hingeSide": "right"
+              },
+              {
+                "id": "open-kitchen-north-win",
+                "name": "Kitchen North Window",
+                "wallId": "wall-g-north",
+                "kind": "window",
+                "offset": 1.4,
+                "width": 1.6,
+                "height": 1.15,
+                "sillHeight": 1.05,
+                "isOpen": false
+              },
+              {
+                "id": "open-bath-g-win",
+                "name": "Ground Bath Window",
+                "wallId": "wall-g-east",
+                "kind": "window",
+                "offset": 1.7,
+                "width": 1,
+                "height": 0.85,
+                "sillHeight": 1.35,
+                "isOpen": false
+              },
+              {
+                "id": "open-living-kitchen-arch",
+                "name": "Living–Kitchen Archway",
+                "wallId": "wall-g-living-kitchen",
+                "kind": "archway",
+                "offset": 3.4,
+                "width": 2.3,
+                "height": 2.55,
+                "sillHeight": 0,
+                "isOpen": true
+              },
+              {
+                "id": "open-living-hall-arch",
+                "name": "Living–Hallway Archway",
+                "wallId": "wall-g-center-spine",
+                "kind": "archway",
+                "offset": 6.2,
+                "width": 2.1,
+                "height": 2.55,
+                "sillHeight": 0,
+                "isOpen": true
+              },
+              {
+                "id": "open-bath-g-door",
+                "name": "Ground Bathroom Door",
+                "wallId": "wall-g-bath-south",
+                "kind": "door",
+                "offset": 1.1,
+                "width": 0.9,
+                "height": 2.1,
+                "sillHeight": 0,
+                "isOpen": true,
+                "openAngleDeg": 86,
+                "hingeSide": "left"
+              },
+              {
+                "id": "open-bed-door",
+                "name": "Master Bedroom Door",
+                "wallId": "wall-f-center-spine",
+                "kind": "door",
+                "offset": 6.3,
+                "width": 0.95,
+                "height": 2.1,
+                "sillHeight": 0,
+                "isOpen": true,
+                "openAngleDeg": 86,
+                "hingeSide": "left"
+              },
+              {
+                "id": "open-bath-upper-door",
+                "name": "Upper Bathroom Door",
+                "wallId": "wall-f-center-spine",
+                "kind": "door",
+                "offset": 2,
+                "width": 0.9,
+                "height": 2.1,
+                "sillHeight": 0,
+                "isOpen": true,
+                "openAngleDeg": 86,
+                "hingeSide": "right"
+              },
+              {
+                "id": "open-balcony-bed-door",
+                "name": "Master Balcony Door",
+                "wallId": "wall-f-south",
+                "kind": "door",
+                "offset": 2.9,
+                "width": 1.45,
+                "height": 2.2,
+                "sillHeight": 0,
+                "isOpen": true,
+                "openAngleDeg": 85,
+                "hingeSide": "left"
+              },
+              {
+                "id": "open-balcony-hall-door",
+                "name": "Landing Balcony Door",
+                "wallId": "wall-f-south",
+                "kind": "door",
+                "offset": 6.9,
+                "width": 1.25,
+                "height": 2.2,
+                "sillHeight": 0,
+                "isOpen": true,
+                "openAngleDeg": 85,
+                "hingeSide": "right"
+              },
+              {
+                "id": "open-bed-west-win",
+                "name": "Bedroom West Window",
+                "wallId": "wall-f-west",
+                "kind": "window",
+                "offset": 6.5,
+                "width": 1.8,
+                "height": 1.45,
+                "sillHeight": 0.75,
+                "isOpen": false
+              },
+              {
+                "id": "open-bath-upper-win",
+                "name": "Upper Bath Window",
+                "wallId": "wall-f-north",
+                "kind": "window",
+                "offset": 2.5,
+                "width": 1.3,
+                "height": 0.95,
+                "sillHeight": 1.3,
+                "isOpen": false
+              },
+              {
+                "id": "open-stair-north-win",
+                "name": "Stair Landing North Window",
+                "wallId": "wall-f-north",
+                "kind": "window",
+                "offset": 7.4,
+                "width": 1.6,
+                "height": 1.65,
+                "sillHeight": 0.65,
+                "isOpen": false
+              }
+            ],
+            "stairs": [
+              {
+                "id": "stair-main",
+                "name": "Main Oak Staircase",
+                "fromFloorId": "floor-ground",
+                "toFloorId": "floor-first",
+                "start": [
+                  4.12,
+                  3.4
+                ],
+                "direction": [
+                  0,
+                  -1
+                ],
+                "width": 1.26,
+                "totalRise": 3.2,
+                "totalRun": 4.16,
+                "stepCount": 16,
+                "hasHandrails": true,
+                "treadMaterial": "wood-oak",
+                "stringerMaterial": "metal-charcoal"
+              }
+            ],
+            "furniture": [
+              {
+                "id": "furn-living-rug",
+                "name": "Living Area Rug",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "kind": "rug",
+                "position": [
+                  -2.7,
+                  0.015,
+                  2
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  3.2,
+                  0.02,
+                  2.4
+                ],
+                "primaryMaterial": "fabric-linen",
+                "collidable": false
+              },
+              {
+                "id": "furn-living-sofa",
+                "name": "L-Line Lounge Sofa",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "kind": "sofa",
+                "position": [
+                  -3.95,
+                  0,
+                  2
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  2.4,
+                  0.82,
+                  0.92
+                ],
+                "primaryMaterial": "fabric-charcoal",
+                "secondaryMaterial": "wood-walnut",
+                "collidable": true
+              },
+              {
+                "id": "furn-living-coffee-table",
+                "name": "Walnut Coffee Table",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "kind": "coffee-table",
+                "position": [
+                  -2.65,
+                  0,
+                  2
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.15,
+                  0.42,
+                  0.65
+                ],
+                "primaryMaterial": "wood-walnut",
+                "secondaryMaterial": "metal-charcoal",
+                "collidable": true
+              },
+              {
+                "id": "furn-living-tv-console",
+                "name": "Media Console & TV",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "kind": "tv-console",
+                "position": [
+                  -3.85,
+                  0,
+                  -0.16
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.65,
+                  1.35,
+                  0.42
+                ],
+                "primaryMaterial": "wood-walnut",
+                "secondaryMaterial": "metal-charcoal",
+                "collidable": true,
+                "interactive": true,
+                "isActive": true
+              },
+              {
+                "id": "furn-living-lamp",
+                "name": "Standing Floor Lamp",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "kind": "lamp",
+                "position": [
+                  -4.4,
+                  0,
+                  0.3
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  0.42,
+                  1.68,
+                  0.42
+                ],
+                "primaryMaterial": "metal-brass",
+                "secondaryMaterial": "fabric-linen",
+                "collidable": true,
+                "interactive": true,
+                "isActive": true
+              },
+              {
+                "id": "furn-kitchen-counter",
+                "name": "Kitchen Base Counter",
+                "floorId": "floor-ground",
+                "roomId": "room-kitchen",
+                "kind": "kitchen-counter",
+                "position": [
+                  -4.45,
+                  0,
+                  -2.85
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  2.5,
+                  0.9,
+                  0.68
+                ],
+                "primaryMaterial": "plaster-cream",
+                "secondaryMaterial": "tile-marble",
+                "collidable": true
+              },
+              {
+                "id": "furn-kitchen-fridge",
+                "name": "Built-In Refrigerator",
+                "floorId": "floor-ground",
+                "roomId": "room-kitchen",
+                "kind": "refrigerator",
+                "position": [
+                  -4.45,
+                  0,
+                  -1.05
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  0.82,
+                  2,
+                  0.72
+                ],
+                "primaryMaterial": "metal-charcoal",
+                "collidable": true,
+                "interactive": true,
+                "isActive": true
+              },
+              {
+                "id": "furn-kitchen-island",
+                "name": "Kitchen Island",
+                "floorId": "floor-ground",
+                "roomId": "room-kitchen",
+                "kind": "kitchen-island",
+                "position": [
+                  -2.75,
+                  0,
+                  -2.5
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  2.1,
+                  0.92,
+                  0.85
+                ],
+                "primaryMaterial": "wood-walnut",
+                "secondaryMaterial": "tile-marble",
+                "collidable": true
+              },
+              {
+                "id": "furn-dining-table",
+                "name": "Oak Dining Table",
+                "floorId": "floor-ground",
+                "roomId": "room-kitchen",
+                "kind": "dining-table",
+                "position": [
+                  -0.75,
+                  0,
+                  -2.65
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.5,
+                  0.76,
+                  0.95
+                ],
+                "primaryMaterial": "wood-oak",
+                "secondaryMaterial": "metal-charcoal",
+                "collidable": true
+              },
+              {
+                "id": "furn-bath-g-vanity",
+                "name": "Powder Vanity & Mirror",
+                "floorId": "floor-ground",
+                "roomId": "room-bath-ground",
+                "kind": "vanity",
+                "position": [
+                  2.8,
+                  0,
+                  -4.05
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.1,
+                  1.85,
+                  0.52
+                ],
+                "primaryMaterial": "wood-walnut",
+                "secondaryMaterial": "tile-marble",
+                "collidable": true
+              },
+              {
+                "id": "furn-bath-g-toilet",
+                "name": "WC Fixture",
+                "floorId": "floor-ground",
+                "roomId": "room-bath-ground",
+                "kind": "toilet",
+                "position": [
+                  1.25,
+                  0,
+                  -3.95
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  0.46,
+                  0.78,
+                  0.68
+                ],
+                "primaryMaterial": "plaster-cream",
+                "collidable": true
+              },
+              {
+                "id": "furn-bath-g-shower",
+                "name": "Walk-In Shower",
+                "floorId": "floor-ground",
+                "roomId": "room-bath-ground",
+                "kind": "shower",
+                "position": [
+                  4.25,
+                  0,
+                  -3.7
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.15,
+                  2.2,
+                  1.2
+                ],
+                "primaryMaterial": "glass-clear",
+                "secondaryMaterial": "metal-charcoal",
+                "collidable": true
+              },
+              {
+                "id": "furn-bed-master",
+                "name": "King Platform Bed",
+                "floorId": "floor-first",
+                "roomId": "room-bedroom-master",
+                "kind": "bed",
+                "position": [
+                  -3.4,
+                  0,
+                  1.9
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  2,
+                  0.95,
+                  2.15
+                ],
+                "primaryMaterial": "fabric-linen",
+                "secondaryMaterial": "wood-walnut",
+                "collidable": true
+              },
+              {
+                "id": "furn-bed-nightstand-1",
+                "name": "Left Nightstand",
+                "floorId": "floor-first",
+                "roomId": "room-bedroom-master",
+                "kind": "nightstand",
+                "position": [
+                  -4.45,
+                  0,
+                  0.55
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  0.55,
+                  0.55,
+                  0.45
+                ],
+                "primaryMaterial": "wood-walnut",
+                "collidable": true
+              },
+              {
+                "id": "furn-bed-wardrobe",
+                "name": "Oak Wardrobe",
+                "floorId": "floor-first",
+                "roomId": "room-bedroom-master",
+                "kind": "wardrobe",
+                "position": [
+                  -1.45,
+                  0,
+                  0
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  2.2,
+                  2.25,
+                  0.62
+                ],
+                "primaryMaterial": "wood-oak",
+                "secondaryMaterial": "metal-brass",
+                "collidable": true
+              },
+              {
+                "id": "furn-bed-desk",
+                "name": "Study Desk & Chair",
+                "floorId": "floor-first",
+                "roomId": "room-bedroom-master",
+                "kind": "desk",
+                "position": [
+                  -0.35,
+                  0,
+                  3.3
+                ],
+                "rotationY": -1.5707963267948966,
+                "dimensions": [
+                  1.35,
+                  0.76,
+                  0.65
+                ],
+                "primaryMaterial": "wood-oak",
+                "secondaryMaterial": "metal-charcoal",
+                "collidable": true
+              },
+              {
+                "id": "furn-bath-u-vanity",
+                "name": "Double Vanity",
+                "floorId": "floor-first",
+                "roomId": "room-bath-upper",
+                "kind": "vanity",
+                "position": [
+                  -2.4,
+                  0,
+                  -4.05
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.5,
+                  1.85,
+                  0.55
+                ],
+                "primaryMaterial": "wood-oak",
+                "secondaryMaterial": "tile-marble",
+                "collidable": true
+              },
+              {
+                "id": "furn-bath-u-toilet",
+                "name": "Upper WC",
+                "floorId": "floor-first",
+                "roomId": "room-bath-upper",
+                "kind": "toilet",
+                "position": [
+                  -0.55,
+                  0,
+                  -3.95
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  0.46,
+                  0.78,
+                  0.68
+                ],
+                "primaryMaterial": "plaster-cream",
+                "collidable": true
+              },
+              {
+                "id": "furn-bath-u-shower",
+                "name": "Glass Rain Shower",
+                "floorId": "floor-first",
+                "roomId": "room-bath-upper",
+                "kind": "shower",
+                "position": [
+                  -4.15,
+                  0,
+                  -3.7
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.25,
+                  2.2,
+                  1.3
+                ],
+                "primaryMaterial": "glass-clear",
+                "secondaryMaterial": "metal-charcoal",
+                "collidable": true
+              }
+            ],
+            "fixtures": [
+              {
+                "id": "fix-sw-living",
+                "name": "Living Room Light Switch",
+                "kind": "light-switch",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "position": [
+                  0.16,
+                  1.25,
+                  4.37
+                ],
+                "rotationY": 3.141592653589793,
+                "dimensions": [
+                  0.1,
+                  0.14,
+                  0.03
+                ],
+                "isOn": true,
+                "targetRoomId": "room-living"
+              },
+              {
+                "id": "fix-sw-kitchen",
+                "name": "Kitchen Light Switch",
+                "kind": "light-switch",
+                "floorId": "floor-ground",
+                "roomId": "room-kitchen",
+                "position": [
+                  -0.25,
+                  1.25,
+                  -0.59
+                ],
+                "rotationY": 3.141592653589793,
+                "dimensions": [
+                  0.1,
+                  0.14,
+                  0.03
+                ],
+                "isOn": true,
+                "targetRoomId": "room-kitchen"
+              },
+              {
+                "id": "fix-sw-hall",
+                "name": "Staircase Hall Light Switch",
+                "kind": "light-switch",
+                "floorId": "floor-ground",
+                "roomId": "room-stair-hall",
+                "position": [
+                  0.69,
+                  1.25,
+                  3
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  0.1,
+                  0.14,
+                  0.03
+                ],
+                "isOn": true,
+                "targetRoomId": "room-stair-hall"
+              },
+              {
+                "id": "fix-sw-bath-g",
+                "name": "Ground Bath Light Switch",
+                "kind": "light-switch",
+                "floorId": "floor-ground",
+                "roomId": "room-bath-ground",
+                "position": [
+                  2.35,
+                  1.25,
+                  -1.11
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  0.1,
+                  0.14,
+                  0.03
+                ],
+                "isOn": true,
+                "targetRoomId": "room-bath-ground"
+              },
+              {
+                "id": "fix-sw-bedroom",
+                "name": "Master Bedroom Light Switch",
+                "kind": "light-switch",
+                "floorId": "floor-first",
+                "roomId": "room-bedroom-master",
+                "position": [
+                  0.51,
+                  1.25,
+                  2.5
+                ],
+                "rotationY": -1.5707963267948966,
+                "dimensions": [
+                  0.1,
+                  0.14,
+                  0.03
+                ],
+                "isOn": true,
+                "targetRoomId": "room-bedroom-master"
+              },
+              {
+                "id": "fix-sw-bath-u",
+                "name": "Upper Bath Light Switch",
+                "kind": "light-switch",
+                "floorId": "floor-first",
+                "roomId": "room-bath-upper",
+                "position": [
+                  0.69,
+                  1.25,
+                  -1.85
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  0.1,
+                  0.14,
+                  0.03
+                ],
+                "isOn": true,
+                "targetRoomId": "room-bath-upper"
+              },
+              {
+                "id": "fix-sw-landing",
+                "name": "Upper Landing Light Switch",
+                "kind": "light-switch",
+                "floorId": "floor-first",
+                "roomId": "room-upper-landing",
+                "position": [
+                  0.69,
+                  1.25,
+                  0.4
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  0.1,
+                  0.14,
+                  0.03
+                ],
+                "isOn": true,
+                "targetRoomId": "room-upper-landing"
+              },
+              {
+                "id": "fix-fan-living",
+                "name": "Living Room Ceiling Fan",
+                "kind": "ceiling-fan",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "position": [
+                  -2.2,
+                  2.7199999999999998,
+                  2
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.32,
+                  0.28,
+                  1.32
+                ],
+                "isOn": true,
+                "material": "wood-walnut"
+              },
+              {
+                "id": "fix-fan-bedroom",
+                "name": "Bedroom Ceiling Fan",
+                "kind": "ceiling-fan",
+                "floorId": "floor-first",
+                "roomId": "room-bedroom-master",
+                "position": [
+                  -2.2,
+                  2.62,
+                  2.1
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  1.28,
+                  0.28,
+                  1.28
+                ],
+                "isOn": false,
+                "material": "wood-oak"
+              },
+              {
+                "id": "fix-curtain-living-front",
+                "name": "Living Front Curtains",
+                "kind": "curtain",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "position": [
+                  -2.9,
+                  1.52,
+                  4.32
+                ],
+                "rotationY": 0,
+                "dimensions": [
+                  2.45,
+                  2.1,
+                  0.08
+                ],
+                "isOn": true,
+                "openingId": "open-living-front-win",
+                "material": "fabric-linen"
+              },
+              {
+                "id": "fix-curtain-living-west",
+                "name": "Living West Curtains",
+                "kind": "curtain",
+                "floorId": "floor-ground",
+                "roomId": "room-living",
+                "position": [
+                  -4.82,
+                  1.52,
+                  2
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  2.05,
+                  2.05,
+                  0.08
+                ],
+                "isOn": false,
+                "openingId": "open-living-west-win",
+                "material": "fabric-linen"
+              },
+              {
+                "id": "fix-curtain-bed-west",
+                "name": "Bedroom West Curtains",
+                "kind": "curtain",
+                "floorId": "floor-first",
+                "roomId": "room-bedroom-master",
+                "position": [
+                  -4.82,
+                  1.5,
+                  2
+                ],
+                "rotationY": 1.5707963267948966,
+                "dimensions": [
+                  2.05,
+                  2,
+                  0.08
+                ],
+                "isOn": true,
+                "openingId": "open-bed-west-win",
+                "material": "fabric-linen"
+              }
+            ],
+            "exterior": [
+              {
+                "id": "ext-step-1",
+                "name": "Porch Step 1",
+                "kind": "step",
+                "position": [
+                  -0.6,
+                  0.05,
+                  5.15
+                ],
+                "dimensions": [
+                  2.2,
+                  0.1,
+                  0.45
+                ],
+                "material": "concrete-paver",
+                "collidable": true
+              },
+              {
+                "id": "ext-step-2",
+                "name": "Porch Step 2",
+                "kind": "step",
+                "position": [
+                  -0.6,
+                  0.1,
+                  4.72
+                ],
+                "dimensions": [
+                  2.2,
+                  0.2,
+                  0.45
+                ],
+                "material": "concrete-paver",
+                "collidable": true
+              },
+              {
+                "id": "ext-walkway",
+                "name": "Entry Walkway",
+                "kind": "walkway",
+                "position": [
+                  -0.6,
+                  0.01,
+                  7.6
+                ],
+                "dimensions": [
+                  2,
+                  0.02,
+                  4.8
+                ],
+                "material": "concrete-paver",
+                "collidable": false
+              },
+              {
+                "id": "ext-driveway",
+                "name": "Side Driveway",
+                "kind": "driveway",
+                "position": [
+                  6.4,
+                  0.01,
+                  4.2
+                ],
+                "dimensions": [
+                  2.8,
+                  0.02,
+                  11.4
+                ],
+                "material": "concrete-smooth",
+                "collidable": false
+              },
+              {
+                "id": "ext-rear-patio",
+                "name": "Garden Patio",
+                "kind": "patio",
+                "position": [
+                  -1.4,
+                  0.08,
+                  -6.1
+                ],
+                "dimensions": [
+                  5.2,
+                  0.16,
+                  3
+                ],
+                "material": "tile-marble",
+                "collidable": true
+              },
+              {
+                "id": "ext-bound-north",
+                "name": "North Boundary Wall",
+                "kind": "boundary-wall",
+                "position": [
+                  0,
+                  0.9,
+                  -9.9
+                ],
+                "dimensions": [
+                  16,
+                  1.8,
+                  0.2
+                ],
+                "material": "stucco-warm",
+                "collidable": true
+              },
+              {
+                "id": "ext-bound-west",
+                "name": "West Boundary Wall",
+                "kind": "boundary-wall",
+                "position": [
+                  -7.9,
+                  0.9,
+                  0
+                ],
+                "dimensions": [
+                  0.2,
+                  1.8,
+                  20
+                ],
+                "material": "stucco-warm",
+                "collidable": true
+              },
+              {
+                "id": "ext-bound-east",
+                "name": "East Boundary Wall",
+                "kind": "boundary-wall",
+                "position": [
+                  7.9,
+                  0.9,
+                  0
+                ],
+                "dimensions": [
+                  0.2,
+                  1.8,
+                  20
+                ],
+                "material": "stucco-warm",
+                "collidable": true
+              },
+              {
+                "id": "ext-bound-south-w",
+                "name": "South Boundary Wall West",
+                "kind": "boundary-wall",
+                "position": [
+                  -4.9,
+                  0.9,
+                  9.9
+                ],
+                "dimensions": [
+                  6.2,
+                  1.8,
+                  0.2
+                ],
+                "material": "stucco-warm",
+                "collidable": true
+              },
+              {
+                "id": "ext-bound-south-mid",
+                "name": "South Boundary Wall Mid",
+                "kind": "boundary-wall",
+                "position": [
+                  2.7,
+                  0.9,
+                  9.9
+                ],
+                "dimensions": [
+                  4.2,
+                  1.8,
+                  0.2
+                ],
+                "material": "stucco-warm",
+                "collidable": true
+              },
+              {
+                "id": "ext-tree-fl",
+                "name": "Front Oak Tree",
+                "kind": "tree",
+                "position": [
+                  -5.8,
+                  0,
+                  7.2
+                ],
+                "dimensions": [
+                  1.6,
+                  4.2,
+                  1.6
+                ],
+                "material": "grass-lawn",
+                "collidable": true
+              },
+              {
+                "id": "ext-tree-bl",
+                "name": "Back Garden Tree",
+                "kind": "tree",
+                "position": [
+                  -6,
+                  0,
+                  -7.8
+                ],
+                "dimensions": [
+                  1.8,
+                  4.6,
+                  1.8
+                ],
+                "material": "grass-lawn",
+                "collidable": true
+              },
+              {
+                "id": "ext-tree-br",
+                "name": "Corner Cypress",
+                "kind": "tree",
+                "position": [
+                  5.6,
+                  0,
+                  -7.6
+                ],
+                "dimensions": [
+                  1.4,
+                  4.4,
+                  1.4
+                ],
+                "material": "grass-lawn",
+                "collidable": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
