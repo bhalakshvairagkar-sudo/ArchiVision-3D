@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: archivision-3d
+    runtime: node
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Optional: mount a Render Persistent Disk and point DATA_DIR to its mount path (e.g. /var/data)
+      # - key: DATA_DIR
+      #   value: /var/data
